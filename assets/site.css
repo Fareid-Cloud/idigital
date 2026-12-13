@@ -57,6 +57,18 @@
 *, *::before, *::after { box-sizing: border-box; }
 
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+
+@media (max-width: 560px) {
+  .header__end > .btn { display: none; }
+  .eyebrow { flex-wrap: wrap; font-size: .66rem; letter-spacing: .14em; }
+  .eyebrow::before { display: none; }
+  .strip figcaption { font-size: .55rem; padding: .4rem .45rem; }
+  .hero__title { font-size: clamp(2.6rem, 13vw, 3.6rem); }
+  [dir="rtl"] .hero__title { font-size: clamp(2.4rem, 12vw, 3.2rem); }
+  .work__meta { padding: .8rem .9rem 1rem; }
+}
+.sheet__cta { margin-top: 1.5rem; }
+.sheet__cta a { display: inline-flex; background: var(--magenta); color: #fff; padding: .8rem 1.3rem; border-radius: 999px; font-size: .95rem; font-weight: 600; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 body {

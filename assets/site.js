@@ -1,0 +1,88 @@
+// iDigital — site.js (no dependencies)
+(function () {
+  'use strict';
+
+  // Header turns solid once the hero is behind us
+  var header = document.getElementById('header');
+  var onScroll = function () {
+    if (!header) return;
+    header.classList.toggle('is-solid', window.scrollY > 40);
+  };
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  // Reveal on scroll
+  var items = document.querySelectorAll('[data-reveal]');
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
+    items.forEach(function (el) { io.observe(el); });
+  } else {
+    items.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  // Filmstrip: duplicate the figures so the -50% loop is seamless
+  var strip = document.getElementById('strip');
+  if (strip) {
+    strip.innerHTML += strip.innerHTML;
+  }
+
+  // Mobile menu
+  var sheet = document.getElementById('sheet');
+  var open = document.getElementById('menuOpen');
+  var close = document.getElementById('menuClose');
+  var setSheet = function (state) {
+    if (!sheet) return;
+    sheet.classList.toggle('open', state);
+    if (open) open.setAttribute('aria-expanded', state ? 'true' : 'false');
+    document.body.style.overflow = state ? 'hidden' : '';
+    if (state && close) close.focus();
+  };
+  if (open) open.addEventListener('click', function () { setSheet(true); });
+  if (close) close.addEventListener('click', function () { setSheet(false); });
+  if (sheet) {
+    sheet.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A') setSheet(false);
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') setSheet(false);
+  });
+
+  // Cursor dot (fine pointers only)
+  if (window.matchMedia('(pointer: fine)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var dot = document.createElement('div');
+    dot.className = 'cursor-dot';
+    document.body.appendChild(dot);
+    var x = 0, y = 0, cx = 0, cy = 0, running = false;
+    var tick = function () {
+      cx += (x - cx) * 0.18;
+      cy += (y - cy) * 0.18;
+      dot.style.transform = 'translate(' + cx + 'px,' + cy + 'px) translate(-50%,-50%)';
+      if (Math.abs(x - cx) > 0.2 || Math.abs(y - cy) > 0.2) {
+        requestAnimationFrame(tick);
+      } else {
+        running = false;
+      }
+    };
+    document.addEventListener('mousemove', function (e) {
+      x = e.clientX; y = e.clientY;
+      if (!running) { running = true; requestAnimationFrame(tick); }
+    }, { passive: true });
+    document.addEventListener('mouseover', function (e) {
+      var t = e.target.closest('a, button, .work, .svc__row');
+      dot.style.width = t ? '34px' : '10px';
+      dot.style.height = t ? '34px' : '10px';
+      dot.style.background = t ? 'rgba(227,28,110,.35)' : '#E31C6E';
+    });
+  }
+
+  var y = document.getElementById('year');
+  if (y) y.textContent = new Date().getFullYear();
+})();

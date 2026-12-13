@@ -364,8 +364,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   letter-spacing: -.02em;
   line-height: 1.35;
 }
-[dir="rtl"] .step__n, [dir="rtl"] .svc__n { letter-spacing: 0; font-size: .9rem; color: var(--magenta); }
-[dir="rtl"] .step__n { color: var(--magenta-soft); }
 [dir="rtl"] .step__when { letter-spacing: 0; text-transform: none; font-size: .8rem; }
 [dir="rtl"] .who{letter-spacing:0;line-height:1.6}
 .principle h3 { font-size: clamp(1.1rem, 1.5vw, 1.35rem); font-weight: 600; letter-spacing: -.02em; }

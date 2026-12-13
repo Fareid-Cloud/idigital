@@ -88,7 +88,9 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 [lang="ar"] body, body.ar { line-height: 1.75; }
 [dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3 { letter-spacing: 0; line-height: 1.18; font-weight: 700; }
 [dir="rtl"] .eyebrow, [dir="rtl"] .mono { letter-spacing: 0; text-transform: none; }
-[dir="rtl"] .display { font-size: clamp(2.5rem, 8.6vw, 8.6rem); }
+[dir="rtl"] .display { font-size: clamp(2.6rem, 8.2vw, 8.2rem); line-height: 1.08; }
+[dir="rtl"] .hero__title { margin-top: clamp(.75rem, 2vw, 1.6rem); }
+[dir="rtl"] .hero__title .line > span { padding-bottom: .08em; }
 
 .eyebrow {
   font-size: .72rem;

@@ -508,7 +508,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 /* ---------- Service cross-links ---------- */
 a.pair { color: inherit; text-decoration: none; }
 .pair h3 { transition: color .3s var(--ease); }
-.pair h3::after { content: " \2192"; color: var(--magenta); font-weight: 400; }
-[dir="rtl"] .pair h3::after { content: " \2190"; }
+.pair h3::after { content: "\00a0\2192"; color: var(--magenta); font-weight: 400; }
+[dir="rtl"] .pair h3::after { content: "\00a0\2190"; }
 .pair:hover h3, .pair:focus-visible h3 { color: var(--magenta); }
 .pair p { max-width: 56ch; }

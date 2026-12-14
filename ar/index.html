@@ -22,7 +22,7 @@
 <meta name="theme-color" content="#17060E">
 <link rel="preload" href="../assets/fonts/alexandria-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/alexandria-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=15">
+<link rel="stylesheet" href="../assets/site.css?v=16">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2317060E'/><circle cx='16' cy='16' r='7' fill='none' stroke='%23E31C6E' stroke-width='3'/><circle cx='16' cy='16' r='2' fill='%23E31C6E'/></svg>">
 <script type="application/ld+json">
 {
@@ -44,8 +44,10 @@
   ]
 }
 </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ar", "mainEntity": [{"@type": "Question", "name": "بتشتغلوا بالعربي ولا بالإنجليزي؟", "acceptedAnswer": {"@type": "Answer", "text": "الاتنين، وكل واحد مكتوب لوحده. عربي طبيعي زي ما حد بيتكلم، وإنجليزي مش مترجم من العربي. لغتين، صوتين، وبراند واحد."}}, {"@type": "Question", "name": "ينفع أبدأ بخدمة واحدة؟", "acceptedAnswer": {"@type": "Answer", "text": "ينفع. خد خدمة، أو خد المجموعة كلها. الخدمة لوحدها بتشتغل، والمجموعة بتطلع أحسن لأن نفس الناس اللي بتعمل الشغل هي اللي بتصرف الميزانية."}}, {"@type": "Question", "name": "أول شهر بياخد قد إيه؟", "acceptedAnswer": {"@type": "Answer", "text": "أربع أسابيع. الأسبوع الأول مراجعة وتحديد اتجاه، والأسابيع التلاتة اللي بعده إنتاج، فأول شهر محتوى وأول مجموعة حملات بيطلعوا جاهزين للنشر."}}, {"@type": "Question", "name": "السعر بيتحدد إزاي؟", "acceptedAnswer": {"@type": "Answer", "text": "حسب الشغل نفسه، وبنتفق عليه قبل ما نبدأ، والمخرجات مكتوبة."}}, {"@type": "Question", "name": "بتقيسوا إيه بالظبط؟", "acceptedAnswer": {"@type": "Answer", "text": "الرسايل والمكالمات والأوردرات والحجوزات. الحاجة اللي بتوصل على تليفون صاحب البراند، مش فولدر سكرين شوتس مقصوص منها الأرقام."}}]}</script>
 </head>
 <body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
 <a class="sr" href="#main">انتقل للمحتوى</a>
 
 <header class="header" id="header">
@@ -103,6 +105,7 @@
       </div>
     </div>
     <div class="strip-zone" aria-label="من الشغل">
+      <button class="strip-zone__toggle" type="button" aria-pressed="false" data-pause="إيقاف" data-play="تشغيل">إيقاف</button>
       <div class="strip" id="strip">
         <figure><img src="../assets/work/s-mokka-1.webp" srcset="../assets/work/s-mokka-1.webp 520w, ../assets/work/mokka-1.webp 900w" sizes="(max-width:1100px) 17vw, 250px" width="900" height="900" alt="حملة سوشيال لمقهى وريستورانت MOKKA"><figcaption>MOKKA · مطاعم</figcaption></figure>
         <figure><img src="../assets/work/s-antique-1.webp" srcset="../assets/work/s-antique-1.webp 520w, ../assets/work/antique-1.webp 900w" sizes="(max-width:1100px) 17vw, 250px" width="900" height="600" alt="حملة عيد الحب لـ ANTIQUE"><figcaption>ANTIQUE · تجزئة</figcaption></figure>
@@ -266,9 +269,43 @@
     </div>
   </section>
 
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section__head">
+        <p class="eyebrow" data-reveal>06 — أسئلة</p>
+        <div>
+          <h2 data-reveal>إجابات قبل ما تسأل.</h2>
+          <p data-reveal data-delay="1">أكتر خمس أسئلة بتتكرر في أول كلام.</p>
+        </div>
+      </div>
+      <div class="faq" data-reveal>
+        <details>
+          <summary>بتشتغلوا بالعربي ولا بالإنجليزي؟</summary>
+          <p>الاتنين، وكل واحد مكتوب لوحده. عربي طبيعي زي ما حد بيتكلم، وإنجليزي مش مترجم من العربي. لغتين، صوتين، وبراند واحد.</p>
+        </details>
+        <details>
+          <summary>ينفع أبدأ بخدمة واحدة؟</summary>
+          <p>ينفع. خد خدمة، أو خد المجموعة كلها. الخدمة لوحدها بتشتغل، والمجموعة بتطلع أحسن لأن نفس الناس اللي بتعمل الشغل هي اللي بتصرف الميزانية.</p>
+        </details>
+        <details>
+          <summary>أول شهر بياخد قد إيه؟</summary>
+          <p>أربع أسابيع. الأسبوع الأول مراجعة وتحديد اتجاه، والأسابيع التلاتة اللي بعده إنتاج، فأول شهر محتوى وأول مجموعة حملات بيطلعوا جاهزين للنشر.</p>
+        </details>
+        <details>
+          <summary>السعر بيتحدد إزاي؟</summary>
+          <p>حسب الشغل نفسه، وبنتفق عليه قبل ما نبدأ، والمخرجات مكتوبة.</p>
+        </details>
+        <details>
+          <summary>بتقيسوا إيه بالظبط؟</summary>
+          <p>الرسايل والمكالمات والأوردرات والحجوزات. الحاجة اللي بتوصل على تليفون صاحب البراند، مش فولدر سكرين شوتس مقصوص منها الأرقام.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
   <section class="contact" id="contact">
     <div class="wrap">
-      <p class="eyebrow" data-reveal>06 — تواصل</p>
+      <p class="eyebrow" data-reveal>07 — تواصل</p>
       <h2 class="contact__title" data-reveal style="margin-top:1.5rem">قول لنا<br>بتبيع <em>إيه</em>.</h2>
       <div class="contact__grid" data-reveal data-delay="1">
         <div>
@@ -309,6 +346,6 @@
   </div>
 </footer>
 
-<script src="../assets/site.js?v=5" defer></script>
+<script src="../assets/site.js?v=6" defer></script>
 </body>
 </html>

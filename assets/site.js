@@ -30,7 +30,21 @@
   // Filmstrip: duplicate the figures so the -50% loop is seamless
   var strip = document.getElementById('strip');
   if (strip) {
+    var half = strip.children.length;
     strip.innerHTML += strip.innerHTML;
+    for (var i = half; i < strip.children.length; i++) {
+      strip.children[i].setAttribute('aria-hidden', 'true');
+    }
+  }
+
+  // Filmstrip pause control
+  var stripToggle = document.querySelector('.strip-zone__toggle');
+  if (strip && stripToggle) {
+    stripToggle.addEventListener('click', function () {
+      var paused = strip.classList.toggle('is-paused');
+      stripToggle.setAttribute('aria-pressed', paused ? 'true' : 'false');
+      stripToggle.textContent = paused ? stripToggle.dataset.play : stripToggle.dataset.pause;
+    });
   }
 
   // Mobile menu

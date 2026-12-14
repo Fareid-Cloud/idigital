@@ -22,7 +22,7 @@
 <meta name="theme-color" content="#17060E">
 <link rel="preload" href="assets/fonts/alexandria-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=15">
+<link rel="stylesheet" href="assets/site.css?v=16">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2317060E'/><circle cx='16' cy='16' r='7' fill='none' stroke='%23E31C6E' stroke-width='3'/><circle cx='16' cy='16' r='2' fill='%23E31C6E'/></svg>">
 <script type="application/ld+json">
 {
@@ -44,8 +44,10 @@
   ]
 }
 </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Arabic or English?", "acceptedAnswer": {"@type": "Answer", "text": "Both, written separately. Arabic that reads like a person wrote it, then English that doesn't sound translated. Two languages, two voices, one brand."}}, {"@type": "Question", "name": "Can we start with one service?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Take one, or take the set. A single service runs on its own, and the set runs better because the same team makes the work and spends the budget."}}, {"@type": "Question", "name": "How long until the first month is live?", "acceptedAnswer": {"@type": "Answer", "text": "Four weeks. Week one is the audit and the direction. Weeks two to four are production, so the first month of content and the first campaign set arrive ready to publish."}}, {"@type": "Question", "name": "How is the work priced?", "acceptedAnswer": {"@type": "Answer", "text": "Per scope, agreed before anything starts, with the deliverables written down."}}, {"@type": "Question", "name": "What do you measure?", "acceptedAnswer": {"@type": "Answer", "text": "Messages, calls, orders and bookings. What shows up on the client's phone, not a folder of screenshots with the numbers cropped out."}}]}</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <a class="sr" href="#main">Skip to content</a>
 
 <header class="header" id="header">
@@ -103,6 +105,7 @@
       </div>
     </div>
     <div class="strip-zone" aria-label="Recent work">
+      <button class="strip-zone__toggle" type="button" aria-pressed="false" data-pause="Pause" data-play="Play">Pause</button>
       <div class="strip" id="strip">
         <figure><img src="assets/work/s-mokka-1.webp" srcset="assets/work/s-mokka-1.webp 520w, assets/work/mokka-1.webp 900w" sizes="(max-width:1100px) 17vw, 250px" width="900" height="900" alt="MOKKA Café &amp; Restaurant social campaign"><figcaption>MOKKA · F&amp;B</figcaption></figure>
         <figure><img src="assets/work/s-antique-1.webp" srcset="assets/work/s-antique-1.webp 520w, assets/work/antique-1.webp 900w" sizes="(max-width:1100px) 17vw, 250px" width="900" height="600" alt="ANTIQUE Valentine's campaign"><figcaption>ANTIQUE · Retail</figcaption></figure>
@@ -266,9 +269,43 @@
     </div>
   </section>
 
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section__head">
+        <p class="eyebrow" data-reveal>06 — Questions</p>
+        <div>
+          <h2 data-reveal>Answers before you ask.</h2>
+          <p data-reveal data-delay="1">The five things that come up on the first call.</p>
+        </div>
+      </div>
+      <div class="faq" data-reveal>
+        <details>
+          <summary>Arabic or English?</summary>
+          <p>Both, written separately. Arabic that reads like a person wrote it, then English that doesn't sound translated. Two languages, two voices, one brand.</p>
+        </details>
+        <details>
+          <summary>Can we start with one service?</summary>
+          <p>Yes. Take one, or take the set. A single service runs on its own, and the set runs better because the same team makes the work and spends the budget.</p>
+        </details>
+        <details>
+          <summary>How long until the first month is live?</summary>
+          <p>Four weeks. Week one is the audit and the direction. Weeks two to four are production, so the first month of content and the first campaign set arrive ready to publish.</p>
+        </details>
+        <details>
+          <summary>How is the work priced?</summary>
+          <p>Per scope, agreed before anything starts, with the deliverables written down.</p>
+        </details>
+        <details>
+          <summary>What do you measure?</summary>
+          <p>Messages, calls, orders and bookings. What shows up on the client's phone, not a folder of screenshots with the numbers cropped out.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
   <section class="contact" id="contact">
     <div class="wrap">
-      <p class="eyebrow" data-reveal>06 — Contact</p>
+      <p class="eyebrow" data-reveal>07 — Contact</p>
       <h2 class="contact__title" data-reveal style="margin-top:1.5rem">Tell us what<br>you're <em>selling</em>.</h2>
       <div class="contact__grid" data-reveal data-delay="1">
         <div>
@@ -309,6 +346,6 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=5" defer></script>
+<script src="assets/site.js?v=6" defer></script>
 </body>
 </html>

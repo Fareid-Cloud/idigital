@@ -404,6 +404,9 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .footer__in { display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: center; justify-content: space-between; border-top: 1px solid var(--line-dark); padding-top: 1.6rem; }
 .footer nav { display: flex; gap: 1.2rem; }
 .footer a:hover { color: var(--rose); }
+.footer__by { display: block; margin-top: .45rem; color: rgba(255, 235, 241, .4); }
+.footer__by a { color: rgba(255, 235, 241, .72); border-bottom: 1px solid rgba(255, 235, 241, .2); }
+.footer__by a:hover { color: var(--rose); border-bottom-color: currentColor; }
 
 /* ---------- Reveal ---------- */
 [data-reveal] { opacity: 0; transform: translateY(20px); transition: opacity 1s var(--ease), transform 1s var(--ease); }

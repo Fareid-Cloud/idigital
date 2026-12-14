@@ -504,3 +504,11 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 .strip-zone__toggle:hover, .strip-zone__toggle:focus-visible { color: var(--rose); border-color: rgba(255, 240, 244, .42); }
 [dir="rtl"] .strip-zone__toggle { letter-spacing: 0; text-transform: none; font-size: .72rem; }
+
+/* ---------- Service cross-links ---------- */
+a.pair { color: inherit; text-decoration: none; }
+.pair h3 { transition: color .3s var(--ease); }
+.pair h3::after { content: " \2192"; color: var(--magenta); font-weight: 400; }
+[dir="rtl"] .pair h3::after { content: " \2190"; }
+.pair:hover h3, .pair:focus-visible h3 { color: var(--magenta); }
+.pair p { max-width: 56ch; }

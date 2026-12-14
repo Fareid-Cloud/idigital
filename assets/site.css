@@ -322,6 +322,13 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .svc__list li { position: relative; }
 .svc__list li:not(:last-child)::after { content: "·"; margin-inline-start: .55rem; color: var(--magenta); }
 
+
+/* service deliverable list: inline dots on wide screens, stacked lines on phones
+   (a wrapped line ending in a separator dot reads as a typo) */
+@media (max-width: 699px) {
+  .svc__list { display: grid; gap: .12rem; font-size: .92rem; line-height: 1.5; }
+  .svc__list li:not(:last-child)::after { content: none; }
+}
 /* ---------- Work ---------- */
 .work-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: clamp(1rem, 2.2vw, 2rem); }
 .work {

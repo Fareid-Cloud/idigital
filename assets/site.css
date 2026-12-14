@@ -506,7 +506,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 [dir="rtl"] .strip-zone__toggle { letter-spacing: 0; text-transform: none; font-size: .72rem; }
 
 /* ---------- Service cross-links ---------- */
-a.pair { color: inherit; text-decoration: none; }
+a.pair { color: inherit; text-decoration: none; grid-template-columns: minmax(0, 260px) minmax(0, 1fr); }
 .pair h3 { transition: color .3s var(--ease); }
 .pair h3::after { content: "\00a0\2192"; color: var(--magenta); font-weight: 400; }
 [dir="rtl"] .pair h3::after { content: "\00a0\2190"; }

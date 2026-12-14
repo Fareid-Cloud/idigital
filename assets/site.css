@@ -359,7 +359,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .step__n { font-size: var(--t-small); letter-spacing: .18em; color: var(--magenta-soft); font-weight: 600; }
 .step h3 { font-size: var(--t-h3); margin-top: 1rem; font-weight: 600; }
 .step p { margin-top: .7rem; font-size: .92rem; color: rgba(255, 235, 241, .72); line-height: 1.65; }
-.step__when { margin-top: auto; padding-top: 1.2rem; font-size: .74rem; letter-spacing: .1em; text-transform: uppercase; color: rgba(255, 235, 241, .45); }
+.step p.step__when { margin-top: auto; padding-top: 1.2rem; font-size: .74rem; letter-spacing: .1em; text-transform: uppercase; color: rgba(255, 235, 241, .45); }
 
 /* five-step chain: the whole chain on one row where there is room, stacked on phones */
 .steps--five { grid-template-columns: repeat(5, minmax(0, 1fr)); }

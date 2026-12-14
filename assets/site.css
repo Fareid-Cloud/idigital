@@ -261,12 +261,13 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .strip figcaption {
   position: absolute;
   inset-inline: 0; bottom: 0;
-  padding: .55rem .6rem;
+  padding: 1.1rem .6rem .55rem;
   font-size: .64rem;
   letter-spacing: .1em;
   text-transform: uppercase;
-  color: rgba(255, 236, 242, .9);
-  background: linear-gradient(transparent, rgba(12, 3, 8, .82));
+  color: rgba(255, 236, 242, .96);
+  background: linear-gradient(transparent, rgba(12, 3, 8, .55) 42%, rgba(12, 3, 8, .92));
+  text-shadow: 0 1px 3px rgba(0, 0, 0, .45);
 }
 [dir="rtl"] .strip figcaption { letter-spacing: 0; text-transform: none; font-size: .7rem; }
 
@@ -482,7 +483,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 .faq summary::-webkit-details-marker { display: none; }
 .faq summary::after {
-  content: "+"; flex: none; color: var(--magenta); font-size: 1.35rem; line-height: 1;
+  content: "+"; flex: none; color: var(--magenta); font-size: 1.6rem; line-height: 1;
   transition: transform .35s var(--ease);
 }
 .faq details[open] summary::after { transform: rotate(45deg); }

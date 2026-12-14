@@ -512,3 +512,7 @@ a.pair { color: inherit; text-decoration: none; grid-template-columns: minmax(0,
 [dir="rtl"] .pair h3::after { content: "\00a0\2190"; }
 .pair:hover h3, .pair:focus-visible h3 { color: var(--magenta); }
 .pair p { max-width: 56ch; }
+
+@media (max-width: 900px) {
+  a.pair { grid-template-columns: 1fr; gap: .5rem; }
+}

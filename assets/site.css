@@ -320,14 +320,14 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 [dir="rtl"] .svc__name small { letter-spacing: 0; text-transform: none; }
 .svc__list { display: flex; flex-wrap: wrap; gap: .35rem .55rem; color: var(--ink-soft); font-size: .9rem; }
 .svc__list li { position: relative; }
-.svc__list li:not(:last-child)::after { content: "·"; margin-inline-start: .55rem; color: var(--magenta); }
+.svc__list li + li::before { content: "·"; margin-inline-end: .55rem; color: var(--magenta); }
 
 
 /* service deliverable list: inline dots on wide screens, stacked lines on phones
    (a wrapped line ending in a separator dot reads as a typo) */
 @media (max-width: 699px) {
   .svc__list { display: grid; gap: .12rem; font-size: .92rem; line-height: 1.5; }
-  .svc__list li:not(:last-child)::after { content: none; }
+  .svc__list li + li::before { content: none; }
 }
 /* ---------- Work ---------- */
 .work-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: clamp(1rem, 2.2vw, 2rem); }

@@ -103,7 +103,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 [dir="rtl"] .eyebrow, [dir="rtl"] .mono { letter-spacing: 0; text-transform: none; }
 [dir="rtl"] .display { font-size: clamp(2.6rem, 8.2vw, 8.2rem); line-height: 1.08; }
 [dir="rtl"] .hero__title { margin-top: clamp(.75rem, 2vw, 1.6rem); }
-[dir="rtl"] .hero__title .line > span { padding-bottom: .08em; }
 
 .eyebrow {
   font-size: .72rem;
@@ -210,9 +209,12 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   color: var(--magenta-soft);
 }
 [dir="rtl"] .hero__title em { font-family: inherit; font-style: normal; color: var(--magenta-soft); font-weight: 700; }
-.hero__title .line { display: block; overflow: hidden; }
+/* the clip box has to be taller than the line box, or descenders (y, g, p) and the
+   Arabic tails get sliced off the bottom of the headline */
+.hero__title .line { display: block; overflow: hidden; margin-bottom: -.1em; }
 .hero__title .line > span {
   display: block;
+  padding-bottom: .12em;
   transform: translateY(105%);
   animation: rise 1.15s var(--ease) forwards;
   animation-delay: calc(var(--i, 0) * 90ms + 120ms);

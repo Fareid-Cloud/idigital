@@ -526,3 +526,20 @@ a.pair { color: inherit; text-decoration: none; grid-template-columns: minmax(0,
 @media (max-width: 900px) {
   a.pair { grid-template-columns: 1fr; gap: .5rem; }
 }
+
+/* ---------- What we need from you ---------- */
+.need {
+  margin-top: clamp(2rem, 4vw, 3.4rem);
+  padding-top: clamp(1.6rem, 3vw, 2.4rem);
+  border-top: 1px solid var(--line-dark);
+  display: grid; gap: clamp(1rem, 2.4vw, 2.4rem);
+  grid-template-columns: minmax(0, .42fr) minmax(0, 1fr);
+}
+.need__k { font-size: var(--t-small); letter-spacing: .18em; text-transform: uppercase; color: var(--magenta-soft); font-weight: 600; }
+[dir="rtl"] .need__k { letter-spacing: 0; text-transform: none; font-size: .95rem; }
+.need__list { display: grid; gap: .85rem 2rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.need__list li { position: relative; font-size: .92rem; line-height: 1.65; color: rgba(255, 235, 241, .72); padding-inline-start: .95rem; }
+.need__list li::before { content: ""; position: absolute; inset-inline-start: 0; top: .62em; width: .3rem; height: .3rem; border-radius: 50%; background: var(--magenta-soft); }
+.need__list b { color: var(--rose); font-weight: 600; }
+.need__note { margin-top: 1.1rem; font-size: .82rem; color: rgba(255, 235, 241, .45); }
+@media (max-width: 800px) { .need { grid-template-columns: 1fr; } .need__list { grid-template-columns: 1fr; } }

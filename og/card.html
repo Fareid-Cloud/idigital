@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Share card</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preload" href="../assets/fonts/alexandria-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/alexandria-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=32">
+<style>
+  html, body { margin: 0; padding: 0; background: #000; }
+  .og {
+    position: relative; width: 1200px; height: 630px; overflow: hidden;
+    background: var(--wine); color: var(--rose);
+    font-family: 'Alexandria', system-ui, sans-serif;
+    isolation: isolate;
+  }
+  .og::before {
+    content: ""; position: absolute; inset: -20%; z-index: 0;
+    background:
+      radial-gradient(46% 46% at 84% 6%, rgba(227, 28, 110, .58), transparent 64%),
+      radial-gradient(52% 52% at 96% 96%, rgba(240, 86, 143, .22), transparent 66%),
+      radial-gradient(58% 60% at 4% 100%, rgba(53, 16, 31, .95), transparent 62%);
+  }
+  .og::after {
+    content: ""; position: absolute; inset: 0; z-index: 0; opacity: .5;
+    background-image:
+      linear-gradient(to right, rgba(255, 240, 244, .07) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 240, 244, .07) 1px, transparent 1px);
+    background-size: 64px 64px;
+    -webkit-mask-image: radial-gradient(72% 76% at 40% 34%, #000 12%, transparent 76%);
+    mask-image: radial-gradient(72% 76% at 40% 34%, #000 12%, transparent 76%);
+  }
+  .og-in {
+    position: relative; z-index: 1; box-sizing: border-box; height: 100%;
+    padding: 58px 68px 54px; display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .og-top { display: flex; align-items: center; justify-content: space-between; }
+  .og-mark { display: flex; align-items: center; gap: 12px; font-size: 27px; font-weight: 600; letter-spacing: -.02em; }
+  .og-mark span { width: 19px; height: 19px; border-radius: 50%; border: 4px solid var(--magenta); box-sizing: border-box; }
+  .og-kick {
+    font-size: 15px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase;
+    color: var(--magenta-soft);
+  }
+  .og-title {
+    margin: 0; font-size: 84px; line-height: .98; letter-spacing: -.045em; font-weight: 600;
+    max-width: 15ch; text-wrap: balance;
+  }
+  .og-foot { display: flex; align-items: baseline; justify-content: space-between; gap: 2rem; }
+  .og-tag { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 30px; color: var(--rose); }
+  .og-url { font-size: 19px; color: rgba(255, 235, 241, .58); letter-spacing: .02em; }
+
+  html[dir="rtl"] .og-title { font-size: 78px; line-height: 1.16; letter-spacing: 0; max-width: 16ch; }
+  html[dir="rtl"] .og-tag { font-family: 'Alexandria', sans-serif; font-style: normal; font-weight: 700; font-size: 27px; }
+  html[dir="rtl"] .og-kick { letter-spacing: 0; text-transform: none; font-size: 19px; }
+</style>
+</head>
+<body>
+<div class="og" id="card">
+  <div class="og-in">
+    <div class="og-top">
+      <div class="og-mark"><span></span>iDigital</div>
+      <div class="og-kick" id="kick"></div>
+    </div>
+    <h1 class="og-title" id="title"></h1>
+    <div class="og-foot">
+      <div class="og-tag" id="tag"></div>
+      <div class="og-url" id="url"></div>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  var lang = q.get('l') === 'ar' ? 'ar' : 'en';
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  document.getElementById('kick').textContent = q.get('k') || '';
+  var lines = (q.get('t') || '').split('|');
+  var h = document.getElementById('title');
+  lines.forEach(function (line, i) {
+    if (i) h.appendChild(document.createElement('br'));
+    h.appendChild(document.createTextNode(line));
+  });
+  document.getElementById('tag').textContent = q.get('g') || (lang === 'ar' ? 'خلّيهم يختاروك.' : 'Make them choose you.');
+  document.getElementById('url').textContent = q.get('u') || 'fareid-cloud.github.io/idigital';
+})();
+</script>
+</body>
+</html>

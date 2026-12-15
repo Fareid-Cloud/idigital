@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /og/
 Sitemap: https://fareid-cloud.github.io/idigital/sitemap.xml

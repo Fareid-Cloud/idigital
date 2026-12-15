@@ -1,0 +1,30 @@
+# iDigital — creative and media agency for Egypt and the Gulf
+
+> iDigital builds brand identity, social content, motion and paid media for brands
+> selling in Egypt and the Gulf, from the first idea to the ad account.
+> English is the default language; the full Arabic version sits under /ar/.
+
+## Services
+- [Brand identity](https://fareid-cloud.github.io/idigital/services/brand/)
+- [Social content](https://fareid-cloud.github.io/idigital/services/social/)
+- [Motion and video](https://fareid-cloud.github.io/idigital/services/motion/)
+- [Paid media](https://fareid-cloud.github.io/idigital/services/paid-media/)
+- [Websites](https://fareid-cloud.github.io/idigital/services/web/)
+
+## Pages
+- [Home and selected work](https://fareid-cloud.github.io/idigital/)
+- [All services](https://fareid-cloud.github.io/idigital/services/)
+- [Process and contact](https://fareid-cloud.github.io/idigital/#contact)
+- [Arabic version](https://fareid-cloud.github.io/idigital/ar/)
+
+## Clients shown on the site
+MOKKA Cafe & Restaurant (F&B), ANTIQUE (retail), Shany Dental Clinic (healthcare).
+
+## Contact
+- Phone and WhatsApp: +201064862913
+- Instagram: https://www.instagram.com/idigital.agency
+
+## Notes
+- Every page exists in English and Arabic; each pair is linked with hreflang.
+- Pricing is per scope and agreed before work starts; the site publishes no fixed prices.
+- Last updated: 2026-12-16

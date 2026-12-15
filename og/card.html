@@ -9,7 +9,7 @@
 <link rel="preload" href="../assets/fonts/alexandria-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css?v=32">
 <style>
-  html, body { margin: 0; padding: 0; background: #000; }
+  html, body { margin: 0; padding: 0; background: #000; direction: ltr; }
   .og {
     position: relative; width: 1200px; height: 630px; overflow: hidden;
     background: var(--wine); color: var(--rose);
@@ -19,12 +19,12 @@
   .og::before {
     content: ""; position: absolute; inset: -20%; z-index: 0;
     background:
-      radial-gradient(46% 46% at 84% 6%, rgba(227, 28, 110, .58), transparent 64%),
-      radial-gradient(52% 52% at 96% 96%, rgba(240, 86, 143, .22), transparent 66%),
-      radial-gradient(58% 60% at 4% 100%, rgba(53, 16, 31, .95), transparent 62%);
+      radial-gradient(44% 44% at 88% 0%, rgba(227, 28, 110, .78), transparent 62%),
+      radial-gradient(50% 50% at 100% 92%, rgba(240, 86, 143, .30), transparent 64%),
+      radial-gradient(60% 62% at 0% 100%, rgba(53, 16, 31, .98), transparent 60%);
   }
   .og::after {
-    content: ""; position: absolute; inset: 0; z-index: 0; opacity: .5;
+    content: ""; position: absolute; inset: 0; z-index: 0; opacity: .65;
     background-image:
       linear-gradient(to right, rgba(255, 240, 244, .07) 1px, transparent 1px),
       linear-gradient(to bottom, rgba(255, 240, 244, .07) 1px, transparent 1px);
@@ -51,9 +51,9 @@
   .og-tag { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 30px; color: var(--rose); }
   .og-url { font-size: 19px; color: rgba(255, 235, 241, .58); letter-spacing: .02em; }
 
-  html[dir="rtl"] .og-title { font-size: 78px; line-height: 1.16; letter-spacing: 0; max-width: 16ch; }
-  html[dir="rtl"] .og-tag { font-family: 'Alexandria', sans-serif; font-style: normal; font-weight: 700; font-size: 27px; }
-  html[dir="rtl"] .og-kick { letter-spacing: 0; text-transform: none; font-size: 19px; }
+  .og[dir="rtl"] .og-title { font-size: 68px; line-height: 1.2; letter-spacing: 0; max-width: 14ch; }
+  .og[dir="rtl"] .og-tag { font-family: 'Alexandria', sans-serif; font-style: normal; font-weight: 700; font-size: 25px; }
+  .og[dir="rtl"] .og-kick { letter-spacing: 0; text-transform: none; font-size: 19px; }
 </style>
 </head>
 <body>
@@ -75,7 +75,7 @@
   var q = new URLSearchParams(location.search);
   var lang = q.get('l') === 'ar' ? 'ar' : 'en';
   document.documentElement.lang = lang;
-  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  document.getElementById('card').setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
   document.getElementById('kick').textContent = q.get('k') || '';
   var lines = (q.get('t') || '').split('|');
   var h = document.getElementById('title');

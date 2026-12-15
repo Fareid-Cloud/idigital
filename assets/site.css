@@ -110,7 +110,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   font-weight: 500;
   letter-spacing: .2em;
   text-transform: uppercase;
-  color: var(--magenta);
+  color: #C4155D;
   display: flex;
   align-items: center;
   gap: .75rem;
@@ -274,6 +274,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 /* ---------- Section shell ---------- */
 .section { padding-block: var(--sec); position: relative; }
 .section--rose { background: var(--rose); }
+.hero .eyebrow, .section--wine .eyebrow, .contact .eyebrow, .footer .eyebrow { color: #F0568F; }
 .section--wine { background: var(--wine); color: var(--rose); }
 .section__head {
   display: grid;
@@ -370,7 +371,7 @@ a.work--more { display: flex; align-items: center; background: var(--wine-2); bo
 .step__n { font-size: var(--t-small); letter-spacing: .18em; color: var(--magenta-soft); font-weight: 600; }
 .step h3 { font-size: var(--t-h3); margin-top: 1rem; font-weight: 600; }
 .step p { margin-top: .7rem; font-size: .92rem; color: rgba(255, 235, 241, .72); line-height: 1.65; }
-.step p.step__when { margin-top: auto; padding-top: 1.2rem; font-size: .74rem; letter-spacing: .1em; text-transform: uppercase; color: rgba(255, 235, 241, .45); }
+.step p.step__when { margin-top: auto; padding-top: 1.2rem; font-size: .74rem; letter-spacing: .1em; text-transform: uppercase; color: rgba(255, 235, 241, .58); }
 
 /* five-step chain: the whole chain on one row where there is room, stacked on phones */
 .steps--five { grid-template-columns: repeat(5, minmax(0, 1fr)); }
@@ -404,7 +405,7 @@ a.work--more { display: flex; align-items: center; background: var(--wine-2); bo
 .contact__title em { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; color: var(--magenta-soft); font-weight: 400; }
 [dir="rtl"] .contact__title em { font-family: inherit; font-style: normal; font-weight: 700; }
 .contact__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: clamp(1.5rem, 3vw, 3rem); margin-top: clamp(2.5rem, 5vw, 4rem); }
-.contact__grid dt { font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: rgba(255, 235, 241, .45); margin-bottom: .6rem; }
+.contact__grid dt { font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: rgba(255, 235, 241, .58); margin-bottom: .6rem; }
 [dir="rtl"] .contact__grid dt { letter-spacing: 0; text-transform: none; }
 .contact__grid dd { margin: 0; font-size: 1.02rem; line-height: 1.6; }
 .contact__grid a { border-bottom: 1px solid rgba(255, 235, 241, .25); transition: border-color .3s, color .3s; }
@@ -415,7 +416,7 @@ a.work--more { display: flex; align-items: center; background: var(--wine-2); bo
 .footer__in { display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: center; justify-content: space-between; border-top: 1px solid var(--line-dark); padding-top: 1.6rem; }
 .footer nav { display: flex; gap: 1.2rem; }
 .footer a:hover { color: var(--rose); }
-.footer__by { display: block; margin-top: .45rem; color: rgba(255, 235, 241, .4); }
+.footer__by { display: block; margin-top: .45rem; color: rgba(255, 235, 241, .58); }
 .footer__by a { color: rgba(255, 235, 241, .72); border-bottom: 1px solid rgba(255, 235, 241, .2); }
 .footer__by a:hover { color: var(--rose); border-bottom-color: currentColor; }
 
@@ -541,5 +542,5 @@ a.pair { color: inherit; text-decoration: none; grid-template-columns: minmax(0,
 .need__list li { position: relative; font-size: .92rem; line-height: 1.65; color: rgba(255, 235, 241, .72); padding-inline-start: .95rem; }
 .need__list li::before { content: ""; position: absolute; inset-inline-start: 0; top: .62em; width: .3rem; height: .3rem; border-radius: 50%; background: var(--magenta-soft); }
 .need__list b { color: var(--rose); font-weight: 600; }
-.need__note { margin-top: 1.1rem; font-size: .82rem; color: rgba(255, 235, 241, .45); }
+.need__note { margin-top: 1.1rem; font-size: .82rem; color: rgba(255, 235, 241, .58); }
 @media (max-width: 800px) { .need { grid-template-columns: 1fr; } .need__list { grid-template-columns: 1fr; } }

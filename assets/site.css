@@ -334,7 +334,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .work-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2.2vw, 2rem); }
 @media (max-width: 1000px) { .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 620px) { .work-grid { grid-template-columns: 1fr; } }
-.work--more { display: flex; align-items: center; background: var(--wine-2); border: 1px solid var(--line-dark); }
+a.work--more { display: flex; align-items: center; background: var(--wine-2); border: 1px solid var(--line-dark); }
 .work__more { padding: clamp(1.4rem, 3vw, 2.2rem); display: grid; gap: .7rem; width: 100%; align-content: center; }
 .work__more-k { font-size: .68rem; letter-spacing: .18em; text-transform: uppercase; color: rgba(255, 233, 240, .55); }
 [dir="rtl"] .work__more-k { letter-spacing: 0; text-transform: none; font-size: .78rem; }

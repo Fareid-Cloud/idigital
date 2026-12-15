@@ -546,10 +546,10 @@ a.pair { color: inherit; text-decoration: none; grid-template-columns: minmax(0,
 @media (max-width: 800px) { .need { grid-template-columns: 1fr; } .need__list { grid-template-columns: 1fr; } }
 
 /* ---------- Footer sitemap ---------- */
-.footer__map { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; max-width: 46rem; padding: 0 0 2rem; }
+.footer .footer__map { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; max-width: 46rem; padding: 0 0 2rem; }
 .footer__col { display: grid; gap: .5rem; align-content: start; }
 .footer__h { font-size: .68rem; letter-spacing: .18em; text-transform: uppercase; color: rgba(255, 235, 241, .58); margin-bottom: .35rem; }
 [dir="rtl"] .footer__h { letter-spacing: 0; text-transform: none; font-size: .82rem; }
 .footer__col a { color: rgba(255, 235, 241, .72); }
 .footer__col a:hover { color: var(--rose); }
-@media (max-width: 620px) { .footer__map { grid-template-columns: 1fr; gap: 1.6rem; } }
+@media (max-width: 620px) { .footer .footer__map { grid-template-columns: 1fr; gap: 1.6rem; } }

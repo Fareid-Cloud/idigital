@@ -555,3 +555,6 @@ a.pair { color: inherit; text-decoration: none; grid-template-columns: minmax(0,
 .footer__col a { color: rgba(255, 235, 241, .72); }
 .footer__col a:hover { color: var(--rose); }
 @media (max-width: 620px) { .footer .footer__map { grid-template-columns: 1fr; gap: 1.6rem; } }
+
+/* ---- selection (2026-12-16) ---- */
+::selection { background: var(--magenta); color: #fff; }

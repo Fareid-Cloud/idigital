@@ -156,6 +156,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 .header__nav a:hover { opacity: 1; }
 .header__nav a:hover::after { transform: scaleX(1); }
+.header__nav a[aria-current="page"] { opacity: 1; }
+.header__nav a[aria-current="page"]::after { transform: scaleX(1); }
 .header__end { display: flex; align-items: center; gap: .8rem; }
 .lang { display: flex; align-items: center; gap: .35rem; font-size: .8rem; font-weight: 500; opacity: .8; direction: ltr; }
 .lang a { padding: .2rem .35rem; }

@@ -408,7 +408,7 @@ a.work--more { display: flex; align-items: center; background: var(--wine-2); bo
 .contact__title { font-size: clamp(2.4rem, 8vw, 7rem); font-weight: 600; letter-spacing: -.05em; line-height: .95; }
 .contact__title em { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; color: var(--magenta-soft); font-weight: 400; }
 [dir="rtl"] .contact__title em { font-family: inherit; font-style: normal; font-weight: 700; }
-.contact__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: clamp(1.5rem, 3vw, 3rem); margin-top: clamp(2.5rem, 5vw, 4rem); }
+.contact__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: clamp(1.5rem, 3vw, 3rem); margin: clamp(2.5rem, 5vw, 4rem) 0 0; }
 .contact__grid dt { font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: rgba(255, 235, 241, .58); margin-bottom: .6rem; }
 [dir="rtl"] .contact__grid dt { letter-spacing: 0; text-transform: none; }
 .contact__grid dd { margin: 0; font-size: 1.02rem; line-height: 1.6; }

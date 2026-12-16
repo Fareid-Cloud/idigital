@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Viewport frame</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+  html, body { margin: 0; padding: 0; background: #6b6b6b; direction: ltr; }
+  #box { position: absolute; top: 0; left: 0; width: 390px; height: 844px; border: 0; background: #fff; }
+  #tag { position: absolute; top: 6px; left: 400px; font: 12px/1.4 monospace; color: #fff; }
+</style>
+</head>
+<body>
+<iframe id="box" title="page preview" src="about:blank"></iframe>
+<div id="tag"></div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  var w = parseInt(q.get('w'), 10) || 390;
+  var h = parseInt(q.get('h'), 10) || 844;
+  var u = q.get('u') || '';
+  var box = document.getElementById('box');
+  box.style.width = w + 'px';
+  box.style.height = h + 'px';
+  document.getElementById('tag').textContent = w + ' x ' + h;
+  if (u) box.src = u;
+})();
+</script>
+</body>
+</html>
